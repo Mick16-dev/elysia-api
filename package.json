@@ -1,0 +1,11 @@
+﻿{
+  "name": "elysia-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/server.ts"
+  },
+  "dependencies": {
+    "elysia": "^1.0.0"
+  }
+}
